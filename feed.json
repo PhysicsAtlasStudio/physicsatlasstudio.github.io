@@ -1,185 +1,185 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
-      "title": "Spectral and temporal optimization of quantum key distribution in optical fibers with bidirectional classical traffic",
+      "title": "Benchmarking Measurement-Based and Measurement-Free Quantum Error Correction: Logical Correctness, Hardware Performance, and Fault Sensitivity",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.29498",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31381",
+      "date": "2026-12-22"
     },
     {
-      "title": "Mixed-state quantum topological order without topological entanglement",
+      "title": "A Simple Dilemma for QBism",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.29500",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31385",
+      "date": "2026-12-22"
     },
     {
-      "title": "Stabilizer R\\'enyi entropies for approximate state preparation cost",
+      "title": "Multiplexed State Preparation by CORDIC Arithmetic for the Periodic Poisson Isometry",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.29507",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31398",
+      "date": "2026-12-22"
     },
     {
-      "title": "A comprehensive quantum information module for Qibo",
+      "title": "Amortized Quantum Layer Training for Language Models",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.29517",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31419",
+      "date": "2026-12-22"
     },
     {
-      "title": "Preparing Gottesman-Kitaev-Preskill code states enforcing only half of the stabilizers",
+      "title": "Calibrating differential quantum sensors: Statistical parameter estimation, theory of accuracy, calibration techniques and precision limits",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.29525",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31453",
+      "date": "2026-12-22"
     },
     {
-      "title": "Efficient Quantum Legendre Readout of Differentiable Functions and Applications to Partial Differential Equations",
+      "title": "Universal Effects of Tidal Curvature on Radiative Decay of Multilevel Emitters",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.29527",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31461",
+      "date": "2026-12-22"
     },
     {
-      "title": "The Protocluster Environments of Little Red Dots",
+      "title": "Tip/tilt from Laser Guide Stars by Curvature Integration Based on a Multi-Layer Frozen-Flow Decomposition",
       "field": "Astrophysics",
-      "url": "https://arxiv.org/abs/2612.29499",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31429",
+      "date": "2026-12-22"
     },
     {
-      "title": "Signatures of the first stars among local extremely metal-poor descendants. I. Population III IMF inference and detection prospects with JWST",
+      "title": "Comparing the Standards of Evidence for Recent Life Detection Claims",
       "field": "Astrophysics",
-      "url": "https://arxiv.org/abs/2612.29501",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31440",
+      "date": "2026-12-22"
     },
     {
-      "title": "On the effect of kinetic undercooling and interface anisotropy on the occurrence of banding in rapid solidification of alloys",
+      "title": "How can a clean multilayer quantum system become an anomalous metal?",
       "field": "Condensed matter",
-      "url": "https://arxiv.org/abs/2612.29457",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31485",
+      "date": "2026-12-22"
     },
     {
-      "title": "Deep machine learning interatomic potential for vanadium oxide",
+      "title": "Imprinting quantum geometry from cavity photons onto matter",
       "field": "Condensed matter",
-      "url": "https://arxiv.org/abs/2612.29459",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31514",
+      "date": "2026-12-22"
     },
     {
-      "title": "The limits of black hole spectroscopy",
+      "title": "Exact equivalence of mass-quadrupole energy fluxes on the cosmological horizon and at future infinity",
       "field": "Gravitation",
-      "url": "https://arxiv.org/abs/2612.29529",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31373",
+      "date": "2026-12-22"
     },
     {
-      "title": "Accelerating thin shells with geodesic passengers",
+      "title": "Asymmetric binary modelling beyond vacuum GR: the interplay between scalar cloud and scalar charge",
       "field": "Gravitation",
-      "url": "https://arxiv.org/abs/2612.29547",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31478",
+      "date": "2026-12-22"
     },
     {
-      "title": "Infrared Triangle at Finite Distance",
+      "title": "Neutrino Mass Ordering Without Prior Hypothesis Testing",
       "field": "Particle physics",
-      "url": "https://arxiv.org/abs/2612.29502",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31365",
+      "date": "2026-12-22"
     },
     {
-      "title": "Spectra and Correlators in the 3d Ising CFT",
+      "title": "Entanglement monogamy in the quantum process tomography of $e^+e^-\\to\\tau^+\\tau^-$",
       "field": "Particle physics",
-      "url": "https://arxiv.org/abs/2612.29505",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31428",
+      "date": "2026-12-22"
     },
     {
-      "title": "Perturbative expansion of Gorkov's polarization propagator",
+      "title": "Bayesian Comparison of Competing Power Countings in the ${}^3P_0$ NN Channel",
       "field": "Nuclear physics",
-      "url": "https://arxiv.org/abs/2612.29637",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31545",
+      "date": "2026-12-22"
     },
     {
-      "title": "Model dependence of machine-learning estimates of impact parameter and transverse spherocity in $\\mathrm{Au+Au}$ collisions",
+      "title": "Nucleon Resonance Studies from Exclusive $KY$ Photo- and Electroproduction with CLAS and CLAS12",
       "field": "Nuclear physics",
-      "url": "https://arxiv.org/abs/2612.29726",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31676",
+      "date": "2026-12-22"
     },
     {
-      "title": "Ultra-efficient fiber-to-chip coupler enabled by low-loss mode converters on thin-film lithium niobate",
+      "title": "Nonlinear Dynamics of Silicon Microring Modulators",
       "field": "Optics",
-      "url": "https://arxiv.org/abs/2612.29538",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31522",
+      "date": "2026-12-22"
     },
     {
-      "title": "Recovering phase-resolved scattering parameters from time domain pulse data utilizing complex time delay",
+      "title": "Design of adaptive excitation guided by learned forecast uncertainty",
       "field": "Optics",
-      "url": "https://arxiv.org/abs/2612.29600",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31526",
+      "date": "2026-12-22"
     },
     {
-      "title": "Eddy-Structured Overturning and Diapycnal Flux over Abyssal Slopes",
+      "title": "A Novel Nodal-Velocity Computation Algorithm for Cell-Centered Lagrangian Schemes in Simulating Two-Dimensional Flows with Strong Shock or Detonation Waves",
       "field": "Fluid dynamics",
-      "url": "https://arxiv.org/abs/2612.29545",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31392",
+      "date": "2026-12-22"
     },
     {
-      "title": "Finite-Transit Response of a Buoyant Plume to a Baroclinic Wave",
+      "title": "Snaking and multistability of vortex-pairing fronts in a forced jet",
       "field": "Fluid dynamics",
-      "url": "https://arxiv.org/abs/2612.29578",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31690",
+      "date": "2026-12-22"
     },
     {
-      "title": "Investigation of Electrical Breakdown in Plasma Focus Devices",
+      "title": "Development of Synthetic Tokamak Diagnostic for Spherical Tokamak Configuration: X-Ray Module",
       "field": "Plasma physics",
-      "url": "https://arxiv.org/abs/2612.29787",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31773",
+      "date": "2026-12-22"
     },
     {
-      "title": "Analytic three-dimensional toroidal MHD equilibria with non-parallel flow",
+      "title": "FreeGSNKE-JAX: A differentiable framework for free-boundary plasma equilibrium calculations on CPUs and GPUs",
       "field": "Plasma physics",
-      "url": "https://arxiv.org/abs/2612.30621",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31791",
+      "date": "2026-12-22"
     },
     {
-      "title": "Soft Wearable Robots for Trunk Postural Control: A Review Linking Robot Design to Wearer Benefit",
+      "title": "Wall-Contact-Induced Ciliary Arrest Stabilizes Noncentral Rotation of Volvox",
       "field": "Biophysics",
-      "url": "https://arxiv.org/abs/2612.29797",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.33480",
+      "date": "2026-12-22"
     },
     {
-      "title": "Error Catastrophe with Increasing Copying Fidelity",
+      "title": "The limits of roly-poly-like stabilization in bipedal walking",
       "field": "Biophysics",
-      "url": "https://arxiv.org/abs/2612.30348",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.34084",
+      "date": "2026-12-22"
     },
     {
-      "title": "When damping destabilizes in space: volume preservation and homoclinic chaos in traveling beam profiles",
+      "title": "Geometric susceptibility and parameter identifiability in nonlinear cyclic feedback systems",
       "field": "Nonlinear dynamics",
-      "url": "https://arxiv.org/abs/2612.31311",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31918",
+      "date": "2026-12-22"
     },
     {
-      "title": "Prevalence of rhythmic brain oscillations in EEG dynamics",
+      "title": "Integrable and superintegrable systems in two dimensions",
       "field": "Nonlinear dynamics",
-      "url": "https://arxiv.org/abs/2612.29490",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.32587",
+      "date": "2026-12-22"
     },
     {
-      "title": "Four-dimensional North Pacific variability and regional impacts from a high-resolution ocean reanalysis",
+      "title": "Prediction of Basin-Scale Flow Quantities in CCS from Pressure, Rate, and Surface Displacement Data",
       "field": "Earth and atmosphere",
-      "url": "https://arxiv.org/abs/2612.29575",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31504",
+      "date": "2026-12-22"
     },
     {
-      "title": "Elastic joint migration inversion using P- and S-wave vector reflectivities",
+      "title": "Climate- and population-attributable change in global urban tropical cyclone exposure risk",
       "field": "Earth and atmosphere",
-      "url": "https://arxiv.org/abs/2612.30252",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31698",
+      "date": "2026-12-22"
     },
     {
-      "title": "Second-Order Response of a Renormalized Point Interaction under Spectral Gaussian Metric Fluctuations",
+      "title": "From the CP2 -Rosochatius system to the generalized MICZ-Kepler system on the (pseudo)sphere",
       "field": "Classical and mathematical physics",
-      "url": "https://arxiv.org/abs/2612.29572",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31383",
+      "date": "2026-12-22"
     },
     {
-      "title": "Boundary elliptic Knizhnik-Zamolodchikov equations and quantum models of interacting tops from associative Yang-Baxter equations of ${\\rm BC}_n$ type",
+      "title": "On the Gutzwiller mean-field functional for the Bose--Hubbard model I: ground states",
       "field": "Classical and mathematical physics",
-      "url": "https://arxiv.org/abs/2612.29791",
-      "date": "2026-12-21"
+      "url": "https://arxiv.org/abs/2612.31448",
+      "date": "2026-12-22"
     }
   ]
 }
