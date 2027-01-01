@@ -1,185 +1,185 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
-      "title": "The Spin-Geometry Theorem and a possibility for subquantum physics",
+      "title": "MFAD: model-factory machine sounds for anomaly detection and identification under day-to-day drift",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.47228",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49166",
+      "date": "2027-01-01"
     },
     {
-      "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
+      "title": "Universal work extraction for correlated quantum states on 1D spin chains",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.47232",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49181",
+      "date": "2027-01-01"
     },
     {
-      "title": "Entanglement crossover at the merging of imaginary Dirac points",
+      "title": "Precision bounds for the estimation of Gaussian measurements",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.47236",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49197",
+      "date": "2027-01-01"
     },
     {
-      "title": "Decoherence-free interactions between giant atoms in a cavity array beyond the Markov approximation",
+      "title": "Why 2D topological phases are classified by anyons, up to invertible states",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.47289",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49215",
+      "date": "2027-01-01"
     },
     {
-      "title": "A Shared-Memory Programming Model for Distributed Quantum Computing",
+      "title": "Quantum-Limited Polarimetric Detection of Fluctuating Targets Under Coherent-State Illumination",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.47306",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49244",
+      "date": "2027-01-01"
     },
     {
-      "title": "Trace-speed metrology: measurement nonseparability and metrological entanglement in noisy two-qubit probes",
+      "title": "Coherent Free Energy Makes Quantum Synchronization a Thermodynamic Resource",
       "field": "Quantum physics",
-      "url": "https://arxiv.org/abs/2612.47319",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49301",
+      "date": "2027-01-01"
     },
     {
-      "title": "Rapid Gravitational-Wave Inference with Batched Parallel Tempering",
+      "title": "PROTEUS: simulating the coupled interior-atmosphere evolution of rocky planets through deep time",
       "field": "Astrophysics",
-      "url": "https://arxiv.org/abs/2612.47196",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49162",
+      "date": "2027-01-01"
     },
     {
-      "title": "Self-Supervised Contrastive Learning of DESI Quasar Spectra",
+      "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects",
       "field": "Astrophysics",
-      "url": "https://arxiv.org/abs/2612.47212",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49178",
+      "date": "2027-01-01"
     },
     {
-      "title": "HieraPG: Hierarchical Point-Group Experts for Precise Equivariant Crystal Property Prediction",
+      "title": "Low-rank tensor decomposition of the electron-phonon vertex in the Wannier representation",
       "field": "Condensed matter",
-      "url": "https://arxiv.org/abs/2612.47200",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49177",
+      "date": "2027-01-01"
     },
     {
-      "title": "Full Boltzmann-equation model of electron transport in direct-gap Ge$_{1-x}$Sn$_x$ alloys: acoustic bottleneck of energy relaxation in the $\\Gamma$ valley and its removal by electron-electron scattering",
+      "title": "Anomaly Bounds on Central Charge in Quantum Spin Chains",
       "field": "Condensed matter",
-      "url": "https://arxiv.org/abs/2612.47201",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49180",
+      "date": "2027-01-01"
     },
     {
-      "title": "Horizon Thermodynamics, Weinhold--Ruppeiner Geometries, and Topological Classification of Charged Black Holes in Rastall Gravity with an Anisotropic Cho--Kim Fluid",
+      "title": "Coherent Quantum Hairy Black Holes from Gravitational Decoupling",
       "field": "Gravitation",
-      "url": "https://arxiv.org/abs/2612.47213",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49214",
+      "date": "2027-01-01"
     },
     {
-      "title": "Charged Black Hole Solutions Surrounded by an Anisotropic Matter Field in Rastall Gravity: Optical Properties and EHT Constraints",
+      "title": "Static self-force on a non-minimally coupled scalar charge in a thin-shell gravastar",
       "field": "Gravitation",
-      "url": "https://arxiv.org/abs/2612.47218",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49226",
+      "date": "2027-01-01"
     },
     {
-      "title": "Nonperturbative M--Type IA String Duality: Microscopic Black Holes and Quantum Entanglement",
+      "title": "The thermal QCD transition as a function of quark masses",
       "field": "Particle physics",
-      "url": "https://arxiv.org/abs/2612.47193",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49173",
+      "date": "2027-01-01"
     },
     {
-      "title": "First-Order Phase Transitions in Large-$N_{c}$ Yang-Mills from Holography",
+      "title": "The MSSM from an indecomposable crystal-quasicrystal heterotic orbifold",
       "field": "Particle physics",
-      "url": "https://arxiv.org/abs/2612.47209",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49179",
+      "date": "2027-01-01"
     },
     {
-      "title": "Phonon structure of low-lying $1^-$ states in semi-magic $^{50}$Ti",
+      "title": "Nuclear densities and reaction dynamics in high-energy fragmentation: complementary constraints on neutron skins",
       "field": "Nuclear physics",
-      "url": "https://arxiv.org/abs/2612.47215",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49513",
+      "date": "2027-01-01"
     },
     {
-      "title": "Nuclear shapes probed by $\\alpha$-decay spectroscopy: The case of Po--Pb transitions",
+      "title": "Shape evolution and coexistence in neutron-rich odd-$A$ rhodium isotopes",
       "field": "Nuclear physics",
-      "url": "https://arxiv.org/abs/2612.47731",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49538",
+      "date": "2027-01-01"
     },
     {
-      "title": "Open-quantum-system theory of superradiant crossovers in solid-state emitter arrays",
+      "title": "Electrical and Coherent Optical Control of Dispersive Index Enhancement in Infrared Graphene Nanoellipses",
       "field": "Optics",
-      "url": "https://arxiv.org/abs/2612.47480",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49285",
+      "date": "2027-01-01"
     },
     {
-      "title": "Ultrathin Broadband PTD Symmetric Surfaces",
+      "title": "The Abbe limit and optical super-resolution",
       "field": "Optics",
-      "url": "https://arxiv.org/abs/2612.47937",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49437",
+      "date": "2027-01-01"
     },
     {
-      "title": "Quadrupolar electrodeformation as a probe of membrane viscosities at coincident relaxation rates",
+      "title": "Squeezing flow in a poroelastic medium between a rigid particle and a plane",
       "field": "Fluid dynamics",
-      "url": "https://arxiv.org/abs/2612.47279",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49258",
+      "date": "2027-01-01"
     },
     {
-      "title": "Strain-driven drop breakup in turbulence",
+      "title": "Matrix-free input-output analysis of wavy-wall channel flow with a physics-informed preconditioner",
       "field": "Fluid dynamics",
-      "url": "https://arxiv.org/abs/2612.47285",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49279",
+      "date": "2027-01-01"
     },
     {
-      "title": "G4PLASMA: A Modular Extension of Geant4 for Charged-Particle Transport in Plasmas",
+      "title": "Tracer Diffusion in Strongly Coupled Plasmas",
       "field": "Plasma physics",
-      "url": "https://arxiv.org/abs/2612.47534",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49658",
+      "date": "2027-01-01"
     },
     {
-      "title": "Joint WBA-LD-LCS Diagnostics of Toroidally Nonuniform Magnetic Topology and Three-Dimensional LCS Reconstruction in RFP Simulations",
+      "title": "The balance equation of physics information: Can physics-informed machine learning and experimental observations give you a unique system state?",
       "field": "Plasma physics",
-      "url": "https://arxiv.org/abs/2612.47827",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49922",
+      "date": "2027-01-01"
     },
     {
-      "title": "tPROP: A tensor framework for propagator-sensitive diffusion MRI",
+      "title": "Reinforcement learning of circling-and-wandering under information-scarce conditions",
       "field": "Biophysics",
-      "url": "https://arxiv.org/abs/2612.47366",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49282",
+      "date": "2027-01-01"
     },
     {
-      "title": "Rare-species loss as a boundary-class transition in noisy Lotka-Volterra communities",
+      "title": "Biophysics-informed neural network (BioPINN) for spatial mapping of tissue fluidity",
       "field": "Biophysics",
-      "url": "https://arxiv.org/abs/2612.47701",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.50205",
+      "date": "2027-01-01"
     },
     {
-      "title": "Hirota equations and reduced multi-component KP integrability of total descendant potential",
+      "title": "Lagrangian multiforms for the Landau--Lifschitz and Krichever--Novikov hierarchies",
       "field": "Nonlinear dynamics",
-      "url": "https://arxiv.org/abs/2612.47417",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49856",
+      "date": "2027-01-01"
     },
     {
-      "title": "Multimolecular transmission kinetics on hypergraphs: thresholds, effective exponents and dynamical consequences of higher-order incidence",
+      "title": "Asymptotic Analysis and Collision Dynamics for $N$-Soliton Solutions of the Defocusing Modified KdV equation on the Nonzero Background",
       "field": "Nonlinear dynamics",
-      "url": "https://arxiv.org/abs/2612.47717",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49865",
+      "date": "2027-01-01"
     },
     {
-      "title": "Rare Event Sampling in Weather and Climate",
+      "title": "An end-to-end framework for physical climate risk assessment",
       "field": "Earth and atmosphere",
-      "url": "https://arxiv.org/abs/2612.47291",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49627",
+      "date": "2027-01-01"
     },
     {
-      "title": "Graph-Based Pair Selection for SBAS InSAR Time Series",
+      "title": "On the Meaning of Uncertainty in Machine-Learning-Based Full-Waveform Inversion",
       "field": "Earth and atmosphere",
-      "url": "https://arxiv.org/abs/2612.47573",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49659",
+      "date": "2027-01-01"
     },
     {
-      "title": "Collisions of Lee-Yang zeros in the Ising antiferromagnet on coupled chains",
+      "title": "The bulk and shear moduli of planar two-phase elastic isotropic composites. Part I: the G-closure bounds and their attainability",
       "field": "Classical and mathematical physics",
-      "url": "https://arxiv.org/abs/2612.47278",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49270",
+      "date": "2027-01-01"
     },
     {
-      "title": "Contact in strain gradient elasticity: The rigid flat punch problem",
+      "title": "The bulk and shear moduli of three-dimensional two-phase elastic isotropic composites: the G-closure bounds and their attainability",
       "field": "Classical and mathematical physics",
-      "url": "https://arxiv.org/abs/2612.47346",
-      "date": "2026-12-31"
+      "url": "https://arxiv.org/abs/2612.49280",
+      "date": "2027-01-01"
     }
   ]
 }
